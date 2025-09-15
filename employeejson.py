@@ -42,7 +42,7 @@ def view():
     
     for emp in employees:
      
-       print(f"Name {emp['name']} Id {emp['id']},Salary {emp['salary']} ,department{emp['dep']}")
+       print(f"Name {emp['name']} Id {emp['id']},Salary {emp['salary']} ,department {emp['dep']}")
        
 def search():
     employees=load_json()
@@ -51,7 +51,7 @@ def search():
     
     for emp in employees:
         if emp["id"] == usr_input:
-            print(f"Name {emp['name']} Id {emp['id']},Salary {emp['salary']} ,department{emp['dep']}")
+            print(f"Name {emp['name']} Id {emp['id']},Salary {emp['salary']} ,departmen t{emp['dep']}")
             search=True
     if search:
         print("🌟 Employee Found successfully")
@@ -75,7 +75,7 @@ def edit_record():
 def delete():
     employees=load_json()
     delete=False
-    urs_input=int(input("enter id"))
+    urs_input=int(input("enter id "))
     for emp in employees:
         if emp['id'] == urs_input:
             employees.remove(emp)
