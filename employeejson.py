@@ -14,14 +14,14 @@ def save_data(data):
         
 def add_employee():
     employees=load_json()
-    name=input("eneter your name")
-    id=int(input("enter your id"))
-    salary=int(input("eneter your salary"))
-    dep=input("enter your department")
+    name=input("eneter your name ")
+    id=int(input("enter your id "))
+    salary=int(input("eneter your salary "))
+    dep=input("enter your department ")
     
     for emp in employees:
         if emp['id'] == id:
-            print("❌id already exists")
+            print("❌ id already exists")
             return
             
     employee={
